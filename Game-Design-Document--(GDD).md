@@ -43,8 +43,6 @@
 - Colorido e alegre, com personagens e cenários lúdicos. O design será inspirado em desenhos animados, com cores vibrantes e formas arredondadas.
 - Animações: Animações específicas para vitória e derrota serão criadas para melhorar a experiência do jogador.
 - Interface do Usuário: Botões interativos e contadores de pontos e vidas serão desenhados na tela para fornecer feedback visual constante ao jogador.
-
-### Áudio
 - Músicas e efeitos sonoros que criam uma atmosfera imersiva. A trilha sonora será alegre e cativante, com efeitos sonoros que indicam a coleta de itens e a interação com obstáculos.
 
 ## 5. Avaliação de Aprendizado
@@ -65,6 +63,15 @@
 - **Início de Nível**: Cada novo nível começará com a função `iniciar_nivel`, que configurará os elementos do labirinto e outros desafios.
 - **Criação de Elementos**: Elementos benéficos e prejudiciais serão gerados aleatoriamente e cairão do topo da tela, desafiando o jogador a coletar ou evitar esses itens.
 
+## Imagem inicial
+
+
+![fundo](https://github.com/akemitti/Bat/assets/141103573/cbede11c-0ae2-4796-b13a-ed8b9d527364)
+
+## Imagens Game Winner e Game Over
+
+![gamewin](https://github.com/akemitti/Bat/assets/141103573/8ee03141-cc41-4ebd-9705-2899f7e6b8c8)
+![gameover](https://github.com/akemitti/Bat/assets/141103573/6ff1cd77-66e1-4204-ad14-3cfa91d55bf6)
 
 
 
